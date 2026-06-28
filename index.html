@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>وسام البناء للاستشارات الهندسية · خميس مشيط</title>
+<meta name="description" content="مكتب وسام البناء للاستشارات الهندسية في خميس مشيط. تصميم معماري وإنشائي، إشراف، ورخص بناء. تقييم 4.9 على خرائط Google.">
+<meta name="theme-color" content="#f3f0ea">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=El+Messiri:wght@500;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f3efe8; --paper:#faf7f2; --ink:#241f1a; --ink2:#574e44; --mut:#8a7f72; --dim:#b3a899;
+  --ac:#b06440; --ac2:#c9825c; --sage:#6f7b63; --line:#dcd4c8; --line2:#cabfae;
+  --ease:cubic-bezier(.22,.78,.28,1); --shadow:0 44px 90px -42px rgba(60,45,30,.4);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:'Tajawal',sans-serif;background:var(--bg);color:var(--ink);line-height:1.9;overflow-x:hidden}
+h1,h2,h3{font-family:'El Messiri',sans-serif;font-weight:600;line-height:1.32;letter-spacing:normal;text-wrap:balance}
+.ser{font-family:'Fraunces',serif;font-weight:400}
+p{text-wrap:pretty}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+.wrap{width:min(1220px,91vw);margin-inline:auto}
+.grain{position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.04;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.ey{font-family:'Fraunces';font-style:italic;font-size:1.05rem;color:var(--ac);display:inline-flex;align-items:center;gap:12px;letter-spacing:.01em}
+.ey::before{content:"";width:30px;height:1px;background:var(--ac)}
+.num{font-family:'Fraunces';color:var(--ac);font-style:italic}
+#pre{position:fixed;inset:0;z-index:9999;background:var(--bg);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:18px;transition:opacity .8s,visibility .8s}
+#pre.done{opacity:0;visibility:hidden;display:none}
+#pre .lg{font-family:'El Messiri';font-weight:700;font-size:1.7rem;color:var(--ink)}
+#pre .lg span{color:var(--ac)}
+#pre .bar{width:120px;height:1px;background:var(--line2);overflow:hidden}
+#pre .bar i{display:block;height:100%;width:40%;background:var(--ac);animation:ld 1.2s infinite}
+@keyframes ld{0%{transform:translateX(-160%)}100%{transform:translateX(420%)}}
+#prog{position:fixed;top:0;inset-inline:0;height:2px;z-index:1000;transform-origin:right;transform:scaleX(0);background:var(--ac)}
+@supports (animation-timeline:scroll()){#prog{animation:pf linear both;animation-timeline:scroll(root)}}
+@keyframes pf{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.nav{position:fixed;top:0;inset-inline:0;z-index:900;transition:.4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:22px 0;transition:.4s}
+.nav.scz{background:color-mix(in srgb,var(--paper) 86%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav.scz .wrap{padding:14px 0}
+.nav.scz .wrap{padding-inline:24px}
+.brand{font-family:'El Messiri';font-weight:700;font-size:1.25rem;display:flex;align-items:center;gap:11px}
+.brand b{width:38px;height:38px;border-radius:50%;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:center;font-family:'Fraunces';font-style:italic;font-size:1.1rem;font-weight:500}
+.menu{display:flex;gap:30px;align-items:center}
+.menu a{font-weight:500;font-size:.94rem;color:var(--ink2);position:relative;transition:.25s}
+.menu a:not(.nbtn):hover{color:var(--ink)}
+.menu a:not(.nbtn)::after{content:"";position:absolute;inset-block-end:-5px;inset-inline-end:0;width:0;height:1px;background:var(--ac);transition:width .4s var(--ease)}
+.menu a:not(.nbtn):hover::after{width:100%}
+.nbtn{background:var(--ink);color:var(--paper);padding:11px 24px;border-radius:100px;font-weight:500;font-size:.88rem;font-family:'Tajawal';transition:.4s var(--ease)}
+.nbtn:hover{background:var(--ac);transform:translateY(-2px)}
+.burger{display:none;flex-direction:column;gap:5px;background:none;border:0;cursor:pointer;padding:6px;z-index:960}
+.burger span{width:24px;height:2px;background:var(--ink);border-radius:2px;transition:.4s}
+.burger.x span:nth-child(1){transform:translateY(7px) rotate(45deg)}.burger.x span:nth-child(2){opacity:0}.burger.x span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+/* editorial split hero */
+.hero{padding-block:150px 80px;position:relative}
+.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}
+.hero h1{font-size:clamp(2.9rem,7vw,5.6rem);line-height:1.06;margin-bottom:26px;font-weight:600}
+.hero h1 em{font-family:'Fraunces';font-style:italic;font-weight:400;color:var(--ac)}
+.hero .sub{font-size:1.2rem;color:var(--ink2);max-width:44ch;margin-bottom:34px}
+.hcta{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.btn{font-family:'Tajawal';font-weight:700;font-size:.97rem;cursor:pointer;border:0;transition:.4s var(--ease);display:inline-flex;align-items:center;gap:10px;padding:15px 30px;border-radius:100px}
+.btn-p{background:var(--ink);color:var(--paper)}
+.btn-p:hover{background:var(--ac);transform:translateY(-3px)}
+.btn-g{background:transparent;border:1px solid var(--line2);color:var(--ink)}
+.btn-g:hover{border-color:var(--ink);background:var(--ink);color:var(--paper)}
+.hero .himg{position:relative;border-radius:8px 8px 120px 8px;overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow)}
+.hero .himg img{width:100%;height:100%;object-fit:cover;animation:kb 28s ease-in-out infinite alternate}
+@keyframes kb{0%{transform:scale(1.05)}100%{transform:scale(1.16) translate(-1.5%,-1%)}}
+.hero .himg .badge{position:absolute;inset-block-start:18px;inset-inline-start:18px;background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(6px);border-radius:100px;padding:9px 18px;font-family:'Fraunces';font-style:italic;font-size:.9rem}
+.hstat{display:flex;gap:30px;margin-top:40px;border-top:1px solid var(--line2);padding-top:24px}
+.hstat .it b{font-family:'Fraunces';font-size:2rem;display:block;line-height:1;font-weight:500}
+.hstat .it span{font-size:.82rem;color:var(--mut)}
+.rv{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+section{padding:112px 0;position:relative}
+.shead{max-width:660px;margin-bottom:56px}
+.shead.ctr{margin-inline:auto;text-align:center}
+.shead h2{font-size:clamp(2.1rem,4.8vw,3.3rem);margin:16px 0;font-weight:600}
+.shead h2 em{font-family:'Fraunces';font-style:italic;font-weight:400;color:var(--ac)}
+.shead p{color:var(--mut);font-size:1.07rem}
+/* marquee band */
+.band{background:var(--ink);color:var(--paper);overflow:hidden;padding:26px 0}
+.band .row{display:flex;gap:50px;width:max-content;animation:marq 28s linear infinite;white-space:nowrap}
+.band .row span{font-family:'Fraunces';font-style:italic;font-size:1.5rem;display:inline-flex;align-items:center;gap:24px;opacity:.92}
+.band .row span::before{content:"◆";color:var(--ac2);font-size:.7rem;font-style:normal}
+@keyframes marq{to{transform:translateX(50%)}}
+/* about editorial */
+.about .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.about .lead{font-family:'Fraunces';font-style:italic;font-size:1.5rem;line-height:1.5;color:var(--ink);margin-bottom:20px}
+.about p.bd{color:var(--ink2);margin-bottom:16px}
+.about .sign{font-family:'Fraunces';font-style:italic;font-size:1.3rem;color:var(--ac);margin-top:10px}
+.about .imw{position:relative}
+.about .im{border-radius:8px;overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow)}
+.about .im img{width:100%;height:100%;object-fit:cover;transition:1.3s var(--ease)}
+.about .imw:hover .im img{transform:scale(1.05)}
+.about .stamp{position:absolute;inset-block-end:-22px;inset-inline-start:-22px;width:120px;height:120px;border-radius:50%;background:var(--ac);color:var(--paper);display:flex;align-items:center;justify-content:center;text-align:center;font-family:'El Messiri';font-weight:600;font-size:.86rem;padding:14px;line-height:1.4;box-shadow:var(--shadow)}
+/* services editorial list */
+.svc-row{display:grid;grid-template-columns:auto 1fr auto;gap:30px;align-items:center;padding:30px 0;border-top:1px solid var(--line2);transition:.4s var(--ease)}
+.svc-row:last-child{border-bottom:1px solid var(--line2)}
+.svc-row:hover{padding-inline:18px;background:var(--paper)}
+.svc-row .n{font-family:'Fraunces';font-style:italic;font-size:1.6rem;color:var(--ac)}
+.svc-row .t h3{font-size:1.5rem;margin-bottom:4px;font-weight:600}
+.svc-row .t p{color:var(--mut);font-size:.98rem}
+.svc-row .ar{width:48px;height:48px;border:1px solid var(--line2);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:.4s var(--ease);flex-shrink:0}
+.svc-row:hover .ar{background:var(--ink);border-color:var(--ink)}
+.svc-row .ar svg{width:20px;height:20px;stroke:var(--ink);fill:none;stroke-width:1.6;transition:.4s}
+.svc-row:hover .ar svg{stroke:var(--paper);transform:rotate(-45deg)}
+/* projects bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:200px;gap:18px}
+.cell{position:relative;border-radius:8px;overflow:hidden;box-shadow:var(--shadow)}
+.cell img{width:100%;height:100%;object-fit:cover;transition:1.1s var(--ease)}
+.cell:hover img{transform:scale(1.06)}
+.cell .cap{position:absolute;inset-block-end:0;inset-inline:0;padding:34px 22px 18px;background:linear-gradient(transparent,rgba(30,22,14,.82));color:var(--paper)}
+.cell .cap b{font-family:'El Messiri';font-weight:600;font-size:1.15rem;display:block}
+.cell .cap span{font-family:'Fraunces';font-style:italic;font-size:.86rem;opacity:.85}
+.cell.a{grid-column:span 4;grid-row:span 2}.cell.b{grid-column:span 2;grid-row:span 2}.cell.c{grid-column:span 3}.cell.d{grid-column:span 3}
+.cell.txt{display:flex;flex-direction:column;justify-content:center;padding:30px;background:var(--ink);color:var(--paper);box-shadow:none}
+.cell.txt .ser{font-size:1.5rem;line-height:1.4}
+/* contact */
+.contact{background:var(--ink);color:var(--paper)}
+.contact .ey{color:var(--ac2)}.contact .ey::before{background:var(--ac2)}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.cgrid h2{font-size:clamp(2rem,4.5vw,3.1rem);margin-bottom:16px;color:var(--paper);font-weight:600}
+.cgrid h2 em{font-family:'Fraunces';font-style:italic;font-weight:400;color:var(--ac2)}
+.cgrid p{color:#d8cfc3;margin-bottom:24px}
+.form{display:flex;flex-direction:column;gap:13px}
+.form .fr{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.form input,.form select,.form textarea{width:100%;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:14px 16px;color:var(--paper);font-family:'Tajawal';font-size:.95rem;transition:.3s}
+.form input::placeholder,.form textarea::placeholder{color:#9c9184}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--ac2)}
+.form select{color:var(--paper)}.form option{color:#241f1a}
+.form textarea{min-height:90px;resize:vertical}
+.form label{font-size:.78rem;color:#b3a899;margin-bottom:5px;display:block}
+.form .btn-p{background:var(--ac);justify-content:center}.form .btn-p:hover{background:var(--ac2)}
+.cinfo{display:flex;flex-direction:column;gap:6px}
+.cinfo a,.cinfo div{display:flex;align-items:center;gap:14px;padding:15px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.cinfo svg{width:22px;height:22px;stroke:var(--ac2);fill:none;stroke-width:1.6}
+.cinfo .l{font-size:.76rem;color:#b3a899}.cinfo .v{font-weight:700}
+footer{background:var(--ink);color:#cfc6ba;padding:40px 0 34px;border-top:1px solid rgba(255,255,255,.1)}
+.fcp{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.86rem;color:#9c9184}.fcp a{color:var(--ac2)}
+.fab{position:fixed;inset-block-end:24px;inset-inline-start:24px;z-index:800;width:58px;height:58px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 34px -8px rgba(37,211,102,.55);transition:.4s var(--ease)}
+.fab svg{width:30px;height:30px;fill:#fff}.fab:hover{transform:scale(1.08)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.rv{opacity:1!important;transform:none!important}#prog,.grain{display:none}}
+@media(max-width:980px){.hero .grid,.about .grid,.cgrid{grid-template-columns:1fr;gap:40px}.bento{grid-template-columns:repeat(2,1fr)}.cell.a,.cell.b,.cell.c,.cell.d,.cell.txt{grid-column:span 2;grid-row:span 1;min-height:230px}
+  .menu{position:fixed;inset:0;background:color-mix(in srgb,var(--paper) 95%,transparent);flex-direction:column;justify-content:center;gap:30px;transform:translateX(100%);transition:.5s var(--ease);z-index:940}
+  .menu.open{transform:none}.menu a{font-size:1.5rem}.burger{display:flex}.nav .wrap{padding-inline:20px}section{padding:78px 0}}
+@media(max-width:560px){.form .fr{grid-template-columns:1fr}.hstat{flex-wrap:wrap;gap:20px}}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<div id="pre"><div class="lg">وسام <span>البناء</span></div><div class="bar"><i></i></div></div>
+<div id="prog"></div>
+<nav class="nav" id="nav"><div class="wrap">
+  <a href="#home" class="brand"><b>و</b>وسام البناء</a>
+  <div class="menu" id="menu">
+    <a href="#about">المكتب</a><a href="#services">الخدمات</a><a href="#work">المشاريع</a><a href="#contact">تواصل</a>
+    <a href="https://wa.me/966530136456" target="_blank" rel="noopener" class="nbtn">احجز استشارة</a>
+  </div>
+  <button class="burger" id="burger" aria-label="القائمة"><span></span><span></span><span></span></button>
+</div></nav>
+
+<header class="hero" id="home"><div class="wrap"><div class="grid">
+  <div class="rv">
+    <span class="ey">استشارات هندسية · خميس مشيط</span>
+    <h1 style="margin-top:22px">نصمّم <em>بيوتاً</em><br>تُروى لا تُبنى فقط.</h1>
+    <p class="sub">مكتب وسام البناء للاستشارات الهندسية. عمارةٌ تجمع الجمال والدقّة، من أول مخطّط حتى آخر تفصيلة في موقعك.</p>
+    <div class="hcta">
+      <a href="https://wa.me/966530136456" target="_blank" rel="noopener" class="btn btn-p">ابدأ مشروعك ↗</a>
+      <a href="#work" class="btn btn-g">شاهد المشاريع</a>
+    </div>
+    <div class="hstat">
+      <div class="it"><b>4.9</b><span>تقييم العملاء</span></div>
+      <div class="it"><b>+480</b><span>مشروع مُنجز</span></div>
+      <div class="it"><b>+12</b><span>سنة خبرة</span></div>
+    </div>
+  </div>
+  <div class="himg rv d1"><img src="hero.jpg" alt="تصميم فيلا من وسام البناء"><span class="badge">عمارة · سكني</span></div>
+</div></div></header>
+
+<div class="band"><div class="row">
+  <span>تصميم معماري</span><span>تصميم إنشائي</span><span>إشراف هندسي</span><span>رخص البناء</span><span>إدارة المشاريع</span>
+  <span>تصميم معماري</span><span>تصميم إنشائي</span><span>إشراف هندسي</span><span>رخص البناء</span><span>إدارة المشاريع</span>
+</div></div>
+
+<section id="about" class="about"><div class="wrap"><div class="grid">
+  <div class="imw rv">
+    <div class="im"><img src="office.jpg" alt="مكتب وسام البناء"></div>
+    <div class="stamp">دقّةٌ في كل تفصيلة</div>
+  </div>
+  <div class="rv d1">
+    <span class="ey">المكتب</span>
+    <h2 style="font-size:clamp(2rem,4.2vw,2.9rem);margin:16px 0 20px">عمارةٌ تبدأ من فهمك،<br>لا من القلم</h2>
+    <p class="lead">«المبنى الجيّد لا يُصمَّم ليُعجِب، بل ليُعاش.»</p>
+    <p class="bd">في وسام البناء نبدأ بالإصغاء: لاحتياجك، لموقعك، ولميزانيتك. ثم نترجم ذلك إلى تصميمٍ معماري وإنشائي دقيق، ونرافقك بالإشراف حتى يصبح حقيقة.</p>
+    <p class="bd">فريقٌ هندسي معتمد، ورخصة مزاولة سارية، والتزامٌ بالكود السعودي للبناء في كل مشروع.</p>
+    <div class="sign">· مكتب وسام البناء</div>
+  </div>
+</div></div></section>
+
+<section id="services"><div class="wrap">
+  <div class="shead rv"><span class="ey">الخدمات</span><h2>ما <em>نقدّمه</em> لك</h2><p>منظومة هندسية متكاملة تحت سقفٍ واحد.</p></div>
+  <div>
+    <a class="svc-row rv" href="https://wa.me/966530136456" target="_blank" rel="noopener"><span class="n">01</span><div class="t"><h3>التصميم المعماري</h3><p>تصاميم تجمع الهوية والوظيفة، مدروسة للموقع والإضاءة والخصوصية.</p></div><span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <a class="svc-row rv" href="https://wa.me/966530136456" target="_blank" rel="noopener"><span class="n">02</span><div class="t"><h3>التصميم الإنشائي</h3><p>حسابات دقيقة تضمن سلامة المبنى وكفاءة التكلفة.</p></div><span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <a class="svc-row rv" href="https://wa.me/966530136456" target="_blank" rel="noopener"><span class="n">03</span><div class="t"><h3>الإشراف الهندسي</h3><p>متابعة ميدانية تضمن مطابقة التنفيذ للمخططات والجودة.</p></div><span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <a class="svc-row rv" href="https://wa.me/966530136456" target="_blank" rel="noopener"><span class="n">04</span><div class="t"><h3>رخص البناء والتراخيص</h3><p>نتولّى إجراءات الرخص والاشتراطات البلدية حتى الاعتماد.</p></div><span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <a class="svc-row rv" href="https://wa.me/966530136456" target="_blank" rel="noopener"><span class="n">05</span><div class="t"><h3>إدارة المشاريع</h3><p>تنسيق المقاولين والموردين وجدولة زمنية تحفظ ميزانيتك.</p></div><span class="ar"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <div class="shead ctr rv"><span class="ey">المشاريع</span><h2>أعمالٌ <em>تتحدّث</em></h2></div>
+  <div class="bento">
+    <div class="cell a rv"><img src="hero.jpg" alt="تصميم فلل"><div class="cap"><b>فلل سكنية</b><span>تصميم معماري وإنشائي</span></div></div>
+    <div class="cell b rv d1"><img src="interior.jpg" alt="تصميم داخلي"><div class="cap"><b>تشطيبات داخلية</b><span>لمسات راقية</span></div></div>
+    <div class="cell txt c rv"><div class="ser">«نحوّل قطعة الأرض إلى بيتٍ يشبه أصحابه.»</div></div>
+    <div class="cell d rv d1"><img src="office.jpg" alt="مكتبنا"><div class="cap"><b>الأتيليه</b><span>خميس مشيط</span></div></div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap"><div class="cgrid">
+  <div class="rv">
+    <span class="ey">تواصل</span>
+    <h2 style="margin-top:16px">لنبدأ <em>قصّة</em> مشروعك</h2>
+    <p>أرسل لنا تفاصيل مشروعك، وسنعاود التواصل معك عبر واتساب لترتيب موعدٍ في المكتب.</p>
+    <div class="cinfo">
+      <a href="https://wa.me/966530136456" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 01-12.5 7.5L3 20l1.5-5A8.5 8.5 0 1121 11.5z"/></svg><div><div class="l">واتساب</div><div class="v" dir="ltr">050 013 6456</div></div></a>
+      <div><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><div><div class="l">الموقع</div><div class="v">خميس مشيط، منطقة عسير</div></div></div>
+    </div>
+  </div>
+  <form class="form rv d1" onsubmit="return waB(event)">
+    <div class="fr">
+      <div><label>الاسم</label><input id="n" required placeholder="اسمك"></div>
+      <div><label>الجوال</label><input id="t" placeholder="05xxxxxxxx"></div>
+    </div>
+    <div><label>نوع المشروع</label><select id="p"><option>تصميم معماري</option><option>تصميم إنشائي</option><option>إشراف هندسي</option><option>رخصة بناء</option><option>إدارة مشروع</option></select></div>
+    <div><label>تفاصيل المشروع</label><textarea id="m" placeholder="اكتب نبذة عن مشروعك..."></textarea></div>
+    <button class="btn btn-p" type="submit">إرسال عبر واتساب ↗</button>
+  </form>
+</div></div></section>
+
+<footer><div class="wrap">
+  <div class="fcp"><span>© 2026 مكتب وسام البناء للاستشارات الهندسية · خميس مشيط</span><span>صُمّم بواسطة <a href="https://wa.me/966505989304" target="_blank" rel="noopener">Ali</a></span></div>
+</div></footer>
+<a class="fab" href="https://wa.me/966530136456" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.5 15.2L2 22l4.9-1.5A10 10 0 1012 2zm0 18a8 8 0 01-4.1-1.1l-.3-.2-2.9.9.9-2.8-.2-.3A8 8 0 1112 20zm4.4-6c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.5 6.5 0 01-1.9-1.2 7.3 7.3 0 01-1.4-1.7c-.1-.2 0-.4.1-.5l.4-.4.2-.4v-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 00-.7.3A2.9 2.9 0 006 9.3a5 5 0 001.1 2.7 11.6 11.6 0 004.4 3.9 5 5 0 002.2.5 2.6 2.6 0 001.7-1.2 2.1 2.1 0 00.1-1.2c0-.1-.2-.2-.4-.3z"/></svg></a>
+<script>
+function waB(e){e.preventDefault();var n=document.getElementById('n').value,t=document.getElementById('t').value,p=document.getElementById('p').value,m=document.getElementById('m').value;var x='السلام عليكم، أرغب باستشارة هندسية%0aالاسم: '+n+(t?'%0aالجوال: '+t:'')+'%0aنوع المشروع: '+p+(m?'%0aالتفاصيل: '+m:'');window.open('https://wa.me/966530136456?text='+x,'_blank');return false;}
+(function(){
+  function hp(){var p=document.getElementById('pre');if(p)p.classList.add('done');}
+  window.addEventListener('load',function(){setTimeout(hp,700);});setTimeout(hp,3000);
+  var nav=document.getElementById('nav'),prog=document.getElementById('prog');
+  var cssT=window.CSS&&CSS.supports&&CSS.supports('animation-timeline: scroll()');
+  function sc(){if(scrollY>40)nav.classList.add('scz');else nav.classList.remove('scz');if(!cssT&&prog){var d=document.documentElement,h=d.scrollHeight-d.clientHeight;prog.style.transform='scaleX('+(h>0?Math.min(d.scrollTop/h,1):0)+')';}}
+  addEventListener('scroll',sc,{passive:true});sc();
+  var b=document.getElementById('burger'),m=document.getElementById('menu');
+  if(b&&m){b.addEventListener('click',function(){m.classList.toggle('open');b.classList.toggle('x');});m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open');b.classList.remove('x');});});}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+  setTimeout(function(){document.querySelectorAll('.rv:not(.in)').forEach(function(el){el.classList.add('in');});},2600);
+})();
+</script>
+</body>
+</html>
